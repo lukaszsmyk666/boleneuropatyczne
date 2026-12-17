@@ -1,0 +1,34 @@
+:root{--bg:#f4f8fd;--text:#1c2b3a;--muted:#55687a;--accent:#2f6fb0;--accent-soft:#e4effa;--warn:#fff7e3;--border:#d5e3f1}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:19px;line-height:1.65;color:var(--text);background:var(--bg)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.top{background:#fff;border-bottom:1px solid var(--border)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-top:14px;padding-bottom:14px}
+.logo{font-weight:700;font-size:1.2rem;color:var(--accent);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{color:var(--text);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-bottom-color:var(--accent);color:var(--accent)}
+.disclaimer{background:var(--warn);font-size:.9rem;padding:10px 0;border-bottom:1px solid #f0e2bc}
+main{padding:36px 20px 60px}
+h1{font-size:2rem;line-height:1.25;margin:0 0 .6em}
+h2{font-size:1.3rem;margin:0 0 .3em}
+a{color:var(--accent)}
+.lead{font-size:1.15rem;color:var(--muted)}
+.hero{padding:10px 0 24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{display:block;background:#fff;border:1px solid var(--border);border-radius:12px;padding:20px;text-decoration:none;color:var(--text);transition:border-color .15s}
+.card:hover{border-color:var(--accent)}
+.card p{margin:0;color:var(--muted);font-size:1rem}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:1rem}
+th,td{text-align:left;padding:10px 12px;border:1px solid var(--border);vertical-align:top}
+th{background:var(--accent-soft)}
+.todo{color:#9a7b2c;font-style:italic}
+.news{background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin:0 0 16px}
+.news time{color:var(--muted);font-size:.9rem}
+.news .src{font-size:.95rem}
+footer{border-top:1px solid var(--border);color:var(--muted);font-size:.9rem;padding:20px 0;background:#fff}
+.logo{display:flex;align-items:center;gap:8px}
+.logo img{width:30px;height:30px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;background:linear-gradient(135deg,#ffffff 0%,#e4effa 100%);border:1px solid var(--border);border-radius:18px;padding:32px;margin-bottom:28px}
+.hero img{width:100%;max-width:340px;justify-self:center}
+@media (max-width:700px){.hero{grid-template-columns:1fr}.hero img{max-width:220px}}
